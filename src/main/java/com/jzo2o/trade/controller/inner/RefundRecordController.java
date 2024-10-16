@@ -38,20 +38,20 @@ public class RefundRecordController implements RefundRecordApi {
      * @param refundAmount 退款金额
      * @return
      */
+//    @Override
+//    @PostMapping("refund")
+//    @ApiOperation(value = "统一收单交易退款", notes = "统一收单交易退款")
+//    @ApiImplicitParams({
+//            @ApiImplicitParam(name = "tradingOrderNo", value = "交易单号", required = true),
+//            @ApiImplicitParam(name = "refundAmount", value = "退款金额", required = true)
+//    })
+//    public ExecutionResultResDTO refundTrading(@RequestParam("tradingOrderNo") Long tradingOrderNo,
+//                                               @RequestParam("refundAmount") BigDecimal refundAmount) {
+//        RefundRecord refundRecord = this.basicPayService.refundTrading(tradingOrderNo, refundAmount);
+//        return BeanUtil.toBean(refundRecord,ExecutionResultResDTO.class);
+//    }
     @Override
     @PostMapping("refund")
-    @ApiOperation(value = "统一收单交易退款", notes = "统一收单交易退款")
-    @ApiImplicitParams({
-            @ApiImplicitParam(name = "tradingOrderNo", value = "交易单号", required = true),
-            @ApiImplicitParam(name = "refundAmount", value = "退款金额", required = true)
-    })
-    public ExecutionResultResDTO refundTrading(@RequestParam("tradingOrderNo") Long tradingOrderNo,
-                                               @RequestParam("refundAmount") BigDecimal refundAmount) {
-        RefundRecord refundRecord = this.basicPayService.refundTrading(tradingOrderNo, refundAmount);
-        return BeanUtil.toBean(refundRecord,ExecutionResultResDTO.class);
-    }
-    @Override
-    @PostMapping("refundNew")
     @ApiOperation(value = "统一收单交易退款", notes = "统一收单交易退款")
     @ApiImplicitParams({
             @ApiImplicitParam(name = "tradingOrderNo", value = "交易单号", required = true),
