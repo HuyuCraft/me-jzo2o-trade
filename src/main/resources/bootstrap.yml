@@ -28,25 +28,19 @@ spring:
     allow-circular-references: true
     # bean名相同覆盖
     allow-bean-definition-overriding: true
-#  cloud:
-#    nacos:
-#      username: ${NACOS_USERNAME}
-#      password: ${NACOS_PASSWORD}
-#      server-addr: ${NACOS_ADDR}
-#      discovery:
-#        namespace: ${NACOS_NAMESPACE}
-#      config:
-#        namespace: ${NACOS_NAMESPACE}
-#        file-extension: yaml
-#        shared-configs: # 共享配置
-#          - data-id: shared-redis-cluster.yaml # 共享redis配置
-#            refresh: false
-#          - data-id: shared-xxl-job.yaml # xxl-job配置
-#            refresh: false
-#          - data-id: shared-rabbitmq.yaml # rabbitmq配置
-#            refresh: false
-#          - data-id: shared-mysql.yaml # mysql配置
-#            refresh: false
+  cloud:
+    nacos:
+      config:
+        file-extension: yaml
+        shared-configs: # 共享配置
+          - data-id: shared-redis-cluster.yaml # 共享redis配置
+            refresh: false
+          - data-id: shared-xxl-job.yaml # xxl-job配置
+            refresh: false
+          - data-id: shared-rabbitmq.yaml # rabbitmq配置
+            refresh: false
+          - data-id: shared-mysql.yaml # mysql配置
+            refresh: false
 
 jzo2o:
   job:
